@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FloydWarshall/FloydWarshall.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/FloydWarshall.Sample/FloydWarshall.Sample.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FloydWarshall.Tests/FloydWarshall.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="README.md" />
+    <File Path="LICENSE" />
+  </Folder>
+</Solution>
